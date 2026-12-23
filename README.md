@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/suhan272/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/suhan272/leetcode/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/suhan272/leetcode/tree/master/0169-majority-element) |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/suhan272/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/suhan272/leetcode/tree/master/0260-single-number-iii) |
 | [0347-top-k-frequent-elements](https://github.com/suhan272/leetcode/tree/master/0347-top-k-frequent-elements) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/suhan272/leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/suhan272/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/suhan272/leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/suhan272/leetcode/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/suhan272/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/suhan272/leetcode/tree/master/0367-valid-perfect-square) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/suhan272/leetcode/tree/master/1952-three-divisors) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/suhan272/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Sliding Window
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/suhan272/leetcode/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/suhan272/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/suhan272/leetcode/tree/master/2413-smallest-even-multiple) |
@@ -337,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
 | [1952-three-divisors](https://github.com/suhan272/leetcode/tree/master/1952-three-divisors) |
 ## Ternary Search
 |  |
@@ -389,4 +394,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/suhan272/leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/suhan272/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suhan272/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
