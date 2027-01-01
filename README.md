@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/suhan272/leetcode/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/suhan272/leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/suhan272/leetcode/tree/master/0242-valid-anagram) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/suhan272/leetcode/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/suhan272/leetcode/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/suhan272/leetcode/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/suhan272/leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/suhan272/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/suhan272/leetcode/tree/master/0169-majority-element) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/suhan272/leetcode/tree/master/0012-integer-to-roman) |
 | [0066-plus-one](https://github.com/suhan272/leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/suhan272/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/suhan272/leetcode/tree/master/0202-happy-number) |
